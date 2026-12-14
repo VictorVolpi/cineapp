@@ -1,5 +1,7 @@
 # CineApp — Plataforma de Streaming
 
+## 🔗 [Ver demo ao vivo → cinevolpi.netlify.app](https://cinevolpi.netlify.app/)
+
 Front-end de uma plataforma de streaming com tema escuro e layout responsivo, construído com React, TypeScript e Vite. Na interface, a marca fictícia se chama **VOLPI CINE+**.
 
 > **Projeto de portfólio, para fins de demonstração.** Não há back-end, contas reais, assinaturas nem hospedagem de filmes ou episódios. A reprodução usa apenas vídeos incorporados do YouTube.
@@ -41,7 +43,7 @@ O estado fica somente em memória e é reiniciado ao recarregar a página. Notif
 | Estilo | Tailwind CSS 3 |
 | Ícones | Lucide React |
 | Qualidade | ESLint |
-| Deploy | Vercel |
+| Deploy | Netlify (demo); configuração para Vercel incluída |
 
 ## Executando localmente
 
@@ -80,7 +82,7 @@ src/
 
 - Nenhuma credencial no código.
 - URLs de vídeo validadas antes da incorporação.
-- Cabeçalhos de segurança definidos em `vercel.json` (CSP, HSTS, `X-Frame-Options`, entre outros).
+- Cabeçalhos de segurança para deploy na Vercel definidos em `vercel.json` (CSP, HSTS, `X-Frame-Options`, entre outros).
 
 ## Direitos autorais
 
